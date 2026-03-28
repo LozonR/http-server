@@ -1,0 +1,4 @@
+.clangd
+client
+server
+Makefile
